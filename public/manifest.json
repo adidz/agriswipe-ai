@@ -1,0 +1,10 @@
+{
+  "name": "AgriSwipe AI",
+  "short_name": "AgriSwipe",
+  "description": "AI-powered agriculture news feed",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#2E7D32",
+  "orientation": "portrait"
+}

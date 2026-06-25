@@ -1,0 +1,752 @@
+[
+  {
+    "id": "001",
+    "category": "markets",
+    "headline": "Wheat prices rose 3.2% this week",
+    "source": "CBOT Futures",
+    "publishedAt": "2026-06-25T01:04:43.806Z",
+    "confidence": 87,
+    "rawContent": "Wheat prices rose 3.2% this week. Chicago wheat futures climbed 3.2% on strong Asian export demand. Tightening global supply is supporting prices across all protein classes.",
+    "aiSummary": {
+      "summary": "Chicago wheat futures climbed 3.2% on strong Asian export demand. Tightening global supply is supporting prices across all protein classes.",
+      "farmerImpact": "Consider locking in prices if selling within 60 days.",
+      "marketImpact": "Bullish near-term outlook for hard red spring wheat.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "002",
+    "category": "weather",
+    "headline": "Heavy rainfall expected across Saskatchewan",
+    "source": "Environment Canada",
+    "publishedAt": "2026-06-24T21:04:43.809Z",
+    "confidence": 91,
+    "rawContent": "Heavy rainfall expected across Saskatchewan. A slow-moving low-pressure system will bring 40-60mm of rain to central Saskatchewan over the next 72 hours. Field conditions are already saturated in many areas.",
+    "aiSummary": {
+      "summary": "A slow-moving low-pressure system will bring 40-60mm of rain to central Saskatchewan over the next 72 hours. Field conditions are already saturated in many areas.",
+      "farmerImpact": "Canola seeding delays may increase; avoid field work until soils drain.",
+      "marketImpact": "Delayed planting could support canola prices later in season.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "003",
+    "category": "exports",
+    "headline": "China increased soybean imports by 12%",
+    "source": "USDA FAS",
+    "publishedAt": "2026-06-24T17:04:43.809Z",
+    "confidence": 84,
+    "rawContent": "China increased soybean imports by 12%. China imported 12% more soybeans in Q1 compared to last year, driven by livestock feed demand recovery. Brazilian origin accounts for 65% of shipments.",
+    "aiSummary": {
+      "summary": "China imported 12% more soybeans in Q1 compared to last year, driven by livestock feed demand recovery. Brazilian origin accounts for 65% of shipments.",
+      "farmerImpact": "Strong demand supports global soybean prices; US growers may benefit from trade flows.",
+      "marketImpact": "Bullish for soybean complex; watch crush margins.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "004",
+    "category": "policy",
+    "headline": "New fertilizer regulations announced in Alberta",
+    "source": "Alberta Agriculture",
+    "publishedAt": "2026-06-24T13:04:43.809Z",
+    "confidence": 88,
+    "rawContent": "New fertilizer regulations announced in Alberta. Alberta introduced stricter nitrogen application limits for farms over 2,000 acres. Compliance reporting begins fall 2026.",
+    "aiSummary": {
+      "summary": "Alberta introduced stricter nitrogen application limits for farms over 2,000 acres. Compliance reporting begins fall 2026.",
+      "farmerImpact": "Compliance costs may increase; review nutrient management plans now.",
+      "marketImpact": "Limited direct market impact; input costs may rise modestly.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "005",
+    "category": "technology",
+    "headline": "New AI spraying system reduces chemical usage by 15%",
+    "source": "AgTech Weekly",
+    "publishedAt": "2026-06-24T09:04:43.809Z",
+    "confidence": 79,
+    "rawContent": "New AI spraying system reduces chemical usage by 15%. John Deere unveiled See & Spray Ultimate with on-board AI that identifies weeds in real time. Field trials show 15% reduction in herbicide use.",
+    "aiSummary": {
+      "summary": "John Deere unveiled See & Spray Ultimate with on-board AI that identifies weeds in real time. Field trials show 15% reduction in herbicide use.",
+      "farmerImpact": "Lower input costs and improved environmental compliance for large operations.",
+      "marketImpact": "Precision ag adoption accelerating; equipment demand rising.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "006",
+    "category": "markets",
+    "headline": "Canola futures hit 6-month high",
+    "source": "ICE Futures",
+    "publishedAt": "2026-06-24T05:04:43.809Z",
+    "confidence": 86,
+    "rawContent": "Canola futures hit 6-month high. Canola closed at $685/tonne, up 2.8% on the session. European biodiesel demand and tight Canadian carryout are driving the rally.",
+    "aiSummary": {
+      "summary": "Canola closed at $685/tonne, up 2.8% on the session. European biodiesel demand and tight Canadian carryout are driving the rally.",
+      "farmerImpact": "Excellent selling opportunity for old-crop inventory.",
+      "marketImpact": "Bullish momentum; resistance at $700.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "007",
+    "category": "weather",
+    "headline": "Drought conditions worsen in southern Alberta",
+    "source": "Agriculture Canada",
+    "publishedAt": "2026-06-24T01:04:43.809Z",
+    "confidence": 93,
+    "rawContent": "Drought conditions worsen in southern Alberta. AAFC drought monitor shows D2 severe drought expanding across southern Alberta. Soil moisture at 30-year lows in Lethbridge corridor.",
+    "aiSummary": {
+      "summary": "AAFC drought monitor shows D2 severe drought expanding across southern Alberta. Soil moisture at 30-year lows in Lethbridge corridor.",
+      "farmerImpact": "Irrigation water allocations may be cut; consider drought-tolerant varieties.",
+      "marketImpact": "Yield concerns could support wheat and barley prices.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "008",
+    "category": "crops",
+    "headline": "Fusarium head blight risk elevated in Manitoba",
+    "source": "Manitoba Crop Alliance",
+    "publishedAt": "2026-06-23T21:04:43.809Z",
+    "confidence": 90,
+    "rawContent": "Fusarium head blight risk elevated in Manitoba. Warm humid conditions favor FHB development in spring wheat. Risk maps show high zones across Red River Valley.",
+    "aiSummary": {
+      "summary": "Warm humid conditions favor FHB development in spring wheat. Risk maps show high zones across Red River Valley.",
+      "farmerImpact": "Apply fungicide at heading if risk threshold exceeded; test grain at harvest.",
+      "marketImpact": "Quality discounts likely for infected wheat lots.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "009",
+    "category": "exports",
+    "headline": "India lifts lentil import restrictions",
+    "source": "Reuters Ag",
+    "publishedAt": "2026-06-23T17:04:43.809Z",
+    "confidence": 82,
+    "rawContent": "India lifts lentil import restrictions. India removed quantitative restrictions on lentil imports through December 2026. Canadian red lentils expected to capture significant share.",
+    "aiSummary": {
+      "summary": "India removed quantitative restrictions on lentil imports through December 2026. Canadian red lentils expected to capture significant share.",
+      "farmerImpact": "Strong export demand for red lentils; review marketing contracts.",
+      "marketImpact": "Bullish for pulse complex; green lentil premiums may follow.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "010",
+    "category": "technology",
+    "headline": "Satellite crop monitoring now free for small farms",
+    "source": "FarmLogs",
+    "publishedAt": "2026-06-23T13:04:43.812Z",
+    "confidence": 76,
+    "rawContent": "Satellite crop monitoring now free for small farms. A new government-backed program offers free satellite NDVI monitoring for farms under 500 acres. Weekly imagery updates included.",
+    "aiSummary": {
+      "summary": "A new government-backed program offers free satellite NDVI monitoring for farms under 500 acres. Weekly imagery updates included.",
+      "farmerImpact": "Better scouting efficiency without capital investment.",
+      "marketImpact": "Data-driven decisions becoming standard across farm sizes.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "011",
+    "category": "markets",
+    "headline": "Corn futures decline on favorable planting weather",
+    "source": "CBOT",
+    "publishedAt": "2026-06-23T09:04:43.812Z",
+    "confidence": 85,
+    "rawContent": "Corn futures decline on favorable planting weather. Corn dropped 1.4% as Midwest forecasts show ideal planting conditions for the next two weeks. Acreage intentions remain near record levels.",
+    "aiSummary": {
+      "summary": "Corn dropped 1.4% as Midwest forecasts show ideal planting conditions for the next two weeks. Acreage intentions remain near record levels.",
+      "farmerImpact": "Hold off on aggressive corn sales until planting progress clarifies.",
+      "marketImpact": "Bearish short-term; watch USDA acreage report.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "012",
+    "category": "weather",
+    "headline": "Frost advisory issued for Peace River region",
+    "source": "Environment Canada",
+    "publishedAt": "2026-06-23T05:04:43.812Z",
+    "confidence": 89,
+    "rawContent": "Frost advisory issued for Peace River region. Overnight lows expected to reach -3°C in the Peace River region. Emerging canola and wheat at risk in low-lying areas.",
+    "aiSummary": {
+      "summary": "Overnight lows expected to reach -3°C in the Peace River region. Emerging canola and wheat at risk in low-lying areas.",
+      "farmerImpact": "Assess crop stage; reseeding may be needed for severely damaged fields.",
+      "marketImpact": "Regional production losses could tighten canola supply.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "013",
+    "category": "policy",
+    "headline": "Federal carbon tax rebate expanded for farmers",
+    "source": "Government of Canada",
+    "publishedAt": "2026-06-23T01:04:43.812Z",
+    "confidence": 92,
+    "rawContent": "Federal carbon tax rebate expanded for farmers. Ottawa announced expanded carbon tax rebates for qualifying farm fuel use, retroactive to January 2026. Average rebate estimated at $4,200 per farm.",
+    "aiSummary": {
+      "summary": "Ottawa announced expanded carbon tax rebates for qualifying farm fuel use, retroactive to January 2026. Average rebate estimated at $4,200 per farm.",
+      "farmerImpact": "Improved cash flow; file claims through CRA portal by September.",
+      "marketImpact": "Neutral market impact; modest reduction in operating costs.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "014",
+    "category": "exports",
+    "headline": "EU bans certain pesticide residues on imports",
+    "source": "European Commission",
+    "publishedAt": "2026-06-22T21:04:43.812Z",
+    "confidence": 87,
+    "rawContent": "EU bans certain pesticide residues on imports. New MRL standards for glyphosate and chlorothalonil residues take effect July 2026. Canadian exporters must meet stricter testing protocols.",
+    "aiSummary": {
+      "summary": "New MRL standards for glyphosate and chlorothalonil residues take effect July 2026. Canadian exporters must meet stricter testing protocols.",
+      "farmerImpact": "Ensure pre-harvest intervals are followed; test export lots early.",
+      "marketImpact": "Potential trade friction for non-compliant shipments.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "015",
+    "category": "crops",
+    "headline": "Soybean aphid populations surging in Ontario",
+    "source": "OMAFRA",
+    "publishedAt": "2026-06-22T17:04:43.812Z",
+    "confidence": 88,
+    "rawContent": "Soybean aphid populations surging in Ontario. Economic threshold exceeded in 40% of surveyed Ontario soybean fields. Populations 2-3x normal for late June.",
+    "aiSummary": {
+      "summary": "Economic threshold exceeded in 40% of surveyed Ontario soybean fields. Populations 2-3x normal for late June.",
+      "farmerImpact": "Scout twice weekly; treat when 250 aphids per plant on 80% of plants.",
+      "marketImpact": "Yield loss risk supports local basis if widespread.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "016",
+    "category": "markets",
+    "headline": "Barley prices firm on malt demand",
+    "source": "Alberta Barley Commission",
+    "publishedAt": "2026-06-22T13:04:43.812Z",
+    "confidence": 83,
+    "rawContent": "Barley prices firm on malt demand. Malt barley bids reached $8.50/bu in Lethbridge area, up from $7.80 last month. Craft brewing demand and tight supplies driving premiums.",
+    "aiSummary": {
+      "summary": "Malt barley bids reached $8.50/bu in Lethbridge area, up from $7.80 last month. Craft brewing demand and tight supplies driving premiums.",
+      "farmerImpact": "Select clean, plump grain for malt contracts; significant premium over feed.",
+      "marketImpact": "Malt barley market tight; feed barley following higher.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "017",
+    "category": "technology",
+    "headline": "Autonomous tractors approved for public roads in Saskatchewan",
+    "source": "Saskatchewan Highways",
+    "publishedAt": "2026-06-22T09:04:43.812Z",
+    "confidence": 80,
+    "rawContent": "Autonomous tractors approved for public roads in Saskatchewan. Saskatchewan became the first province to allow Level 4 autonomous tractors on designated rural routes during planting and harvest.",
+    "aiSummary": {
+      "summary": "Saskatchewan became the first province to allow Level 4 autonomous tractors on designated rural routes during planting and harvest.",
+      "farmerImpact": "Labor savings for large operations; insurance requirements apply.",
+      "marketImpact": "Accelerates adoption of autonomous farm equipment.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "018",
+    "category": "weather",
+    "headline": "Heat dome forecast for Prairie region next week",
+    "source": "Weather Network Ag",
+    "publishedAt": "2026-06-22T05:04:43.812Z",
+    "confidence": 90,
+    "rawContent": "Heat dome forecast for Prairie region next week. Temperatures expected to exceed 35°C across southern Prairies for 4-5 consecutive days. Heat stress likely for flowering canola.",
+    "aiSummary": {
+      "summary": "Temperatures expected to exceed 35°C across southern Prairies for 4-5 consecutive days. Heat stress likely for flowering canola.",
+      "farmerImpact": "Irrigate where possible; avoid spraying during peak heat.",
+      "marketImpact": "Heat stress during flowering could reduce canola yields 10-15%.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "019",
+    "category": "exports",
+    "headline": "Japan increases wheat imports from Canada",
+    "source": "AAFC Trade",
+    "publishedAt": "2026-06-22T01:04:43.812Z",
+    "confidence": 85,
+    "rawContent": "Japan increases wheat imports from Canada. Japan purchased 180,000 tonnes of Canadian wheat in latest tender, 22% above year-ago levels. Quality premiums paid for CWRS.",
+    "aiSummary": {
+      "summary": "Japan purchased 180,000 tonnes of Canadian wheat in latest tender, 22% above year-ago levels. Quality premiums paid for CWRS.",
+      "farmerImpact": "Strong export demand supports Canadian wheat basis.",
+      "marketImpact": "Bullish for high-protein wheat classes.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "020",
+    "category": "policy",
+    "headline": "Saskatchewan water rights reform passed",
+    "source": "Saskatchewan Legislature",
+    "publishedAt": "2026-06-21T21:04:43.812Z",
+    "confidence": 86,
+    "rawContent": "Saskatchewan water rights reform passed. New legislation modernizes irrigation water allocation with priority for food production. Existing licenses grandfathered through 2030.",
+    "aiSummary": {
+      "summary": "New legislation modernizes irrigation water allocation with priority for food production. Existing licenses grandfathered through 2030.",
+      "farmerImpact": "Review water license status; new applications face stricter environmental review.",
+      "marketImpact": "Irrigated acreage growth may slow; dryland values stable.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "021",
+    "category": "crops",
+    "headline": "Clubroot detected in new Peace River canola fields",
+    "source": "Alberta Canola",
+    "publishedAt": "2026-06-21T17:04:43.812Z",
+    "confidence": 91,
+    "rawContent": "Clubroot detected in new Peace River canola fields. Clubroot spores confirmed in three previously clean fields in Peace River district. All fields within 5km quarantine zone.",
+    "aiSummary": {
+      "summary": "Clubroot spores confirmed in three previously clean fields in Peace River district. All fields within 5km quarantine zone.",
+      "farmerImpact": "Extend rotation to 1 in 4 years; use resistant varieties and sanitize equipment.",
+      "marketImpact": "Long-term yield risk in affected areas.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "022",
+    "category": "markets",
+    "headline": "Soybean oil rallies on biodiesel mandate expansion",
+    "source": "CBOT",
+    "publishedAt": "2026-06-21T13:04:43.812Z",
+    "confidence": 88,
+    "rawContent": "Soybean oil rallies on biodiesel mandate expansion. Soybean oil futures rose 4.1% after EPA proposed increasing renewable diesel blending requirements. Crush margins expanded sharply.",
+    "aiSummary": {
+      "summary": "Soybean oil futures rose 4.1% after EPA proposed increasing renewable diesel blending requirements. Crush margins expanded sharply.",
+      "farmerImpact": "Strong crush demand supports soybean prices indirectly.",
+      "marketImpact": "Very bullish for soybean oil; watch crush spread.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "023",
+    "category": "technology",
+    "headline": "Drone seeding adoption doubles in Western Canada",
+    "source": "DroneDeploy Ag",
+    "publishedAt": "2026-06-21T09:04:43.812Z",
+    "confidence": 74,
+    "rawContent": "Drone seeding adoption doubles in Western Canada. Aerial seeding by drone grew 112% year-over-year in Western Canada, primarily for cover crops and difficult terrain.",
+    "aiSummary": {
+      "summary": "Aerial seeding by drone grew 112% year-over-year in Western Canada, primarily for cover crops and difficult terrain.",
+      "farmerImpact": "Cost-effective for cover crop establishment and spot reseeding.",
+      "marketImpact": "Ag drone market expanding rapidly.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "024",
+    "category": "weather",
+    "headline": "Hailstorm damages 15,000 acres in central Alberta",
+    "source": "Canadian Crop Hail",
+    "publishedAt": "2026-06-21T05:04:43.812Z",
+    "confidence": 94,
+    "rawContent": "Hailstorm damages 15,000 acres in central Alberta. Severe hail on June 18 damaged an estimated 15,000 acres of canola and wheat near Red Deer. Insurance claims already filed.",
+    "aiSummary": {
+      "summary": "Severe hail on June 18 damaged an estimated 15,000 acres of canola and wheat near Red Deer. Insurance claims already filed.",
+      "farmerImpact": "Document damage within 48 hours; do not destroy crops before adjuster visit.",
+      "marketImpact": "Localized supply impact; minimal effect on national balance sheet.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "025",
+    "category": "exports",
+    "headline": "Mexico lifts retaliatory tariffs on Canadian canola",
+    "source": "Global Affairs Canada",
+    "publishedAt": "2026-06-21T01:04:43.812Z",
+    "confidence": 89,
+    "rawContent": "Mexico lifts retaliatory tariffs on Canadian canola. Mexico removed 5% retaliatory tariff on Canadian canola oil effective immediately. Bilateral trade normalization continues.",
+    "aiSummary": {
+      "summary": "Mexico removed 5% retaliatory tariff on Canadian canola oil effective immediately. Bilateral trade normalization continues.",
+      "farmerImpact": "Improved export competitiveness to key North American market.",
+      "marketImpact": "Bullish for canola crush and oil exports.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "026",
+    "category": "policy",
+    "headline": "New soil carbon credit program launches",
+    "source": "Environment Canada",
+    "publishedAt": "2026-06-20T21:04:43.812Z",
+    "confidence": 81,
+    "rawContent": "New soil carbon credit program launches. Federal soil carbon sequestration credit program opens enrollment for no-till and cover crop practices. Credits estimated at $15-25/acre annually.",
+    "aiSummary": {
+      "summary": "Federal soil carbon sequestration credit program opens enrollment for no-till and cover crop practices. Credits estimated at $15-25/acre annually.",
+      "farmerImpact": "Additional revenue stream for conservation practices already in use.",
+      "marketImpact": "Carbon markets maturing; long-term land value implications.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "027",
+    "category": "crops",
+    "headline": "Wheat midge populations low across Prairies",
+    "source": "Saskatchewan Agriculture",
+    "publishedAt": "2026-06-20T17:04:43.812Z",
+    "confidence": 87,
+    "rawContent": "Wheat midge populations low across Prairies. Wheat midge survey shows below-threshold populations across 92% of monitored sites. Low risk year for midge damage.",
+    "aiSummary": {
+      "summary": "Wheat midge survey shows below-threshold populations across 92% of monitored sites. Low risk year for midge damage.",
+      "farmerImpact": "Reduced need for insecticide applications; savings of $8-12/acre.",
+      "marketImpact": "Neutral; slightly positive for yield expectations.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "028",
+    "category": "markets",
+    "headline": "Oat prices surge on food industry demand",
+    "source": "Prairie Oat Growers",
+    "publishedAt": "2026-06-20T13:04:43.812Z",
+    "confidence": 84,
+    "rawContent": "Oat prices surge on food industry demand. Milling oat prices reached $5.20/bu, highest since 2022. Food manufacturer restocking and tight Canadian supplies driving rally.",
+    "aiSummary": {
+      "summary": "Milling oat prices reached $5.20/bu, highest since 2022. Food manufacturer restocking and tight Canadian supplies driving rally.",
+      "farmerImpact": "Strong selling window for quality milling oats.",
+      "marketImpact": "Bullish; new crop contracts available at premiums.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "029",
+    "category": "technology",
+    "headline": "AI yield prediction tool achieves 94% accuracy",
+    "source": "Granular Ag",
+    "publishedAt": "2026-06-20T09:04:43.812Z",
+    "confidence": 78,
+    "rawContent": "AI yield prediction tool achieves 94% accuracy. Machine learning yield model trained on 10 years of Prairie data achieved 94% accuracy at V6 stage for corn and canola.",
+    "aiSummary": {
+      "summary": "Machine learning yield model trained on 10 years of Prairie data achieved 94% accuracy at V6 stage for corn and canola.",
+      "farmerImpact": "Better marketing decisions with mid-season yield estimates.",
+      "marketImpact": "Data analytics becoming essential farm management tool.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "030",
+    "category": "weather",
+    "headline": "La Niña conditions developing for fall harvest",
+    "source": "NOAA Climate",
+    "publishedAt": "2026-06-20T05:04:43.812Z",
+    "confidence": 83,
+    "rawContent": "La Niña conditions developing for fall harvest. NOAA confirms 70% probability of La Niña developing by September. Historically associated with drier Prairie fall conditions.",
+    "aiSummary": {
+      "summary": "NOAA confirms 70% probability of La Niña developing by September. Historically associated with drier Prairie fall conditions.",
+      "farmerImpact": "Plan harvest logistics early; dry conditions favor quick combining.",
+      "marketImpact": "Dry fall could support quality premiums for cereals.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "031",
+    "category": "exports",
+    "headline": "Bangladesh increases lentil purchases from Canada",
+    "source": "Pulse Canada",
+    "publishedAt": "2026-06-20T01:04:43.812Z",
+    "confidence": 86,
+    "rawContent": "Bangladesh increases lentil purchases from Canada. Bangladesh tender awarded 85,000 tonnes of Canadian red lentils at $0.42/lb CIF. Strong demand from South Asian food programs.",
+    "aiSummary": {
+      "summary": "Bangladesh tender awarded 85,000 tonnes of Canadian red lentils at $0.42/lb CIF. Strong demand from South Asian food programs.",
+      "farmerImpact": "Continued strong export pipeline for red lentils.",
+      "marketImpact": "Bullish pulse market; monitor shipping capacity.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "032",
+    "category": "policy",
+    "headline": "Pesticide re-evaluation delays announced",
+    "source": "PMRA Canada",
+    "publishedAt": "2026-06-19T21:04:43.812Z",
+    "confidence": 90,
+    "rawContent": "Pesticide re-evaluation delays announced. Health Canada extended review timeline for neonicotinoid seed treatments by 18 months. Current products remain registered.",
+    "aiSummary": {
+      "summary": "Health Canada extended review timeline for neonicotinoid seed treatments by 18 months. Current products remain registered.",
+      "farmerImpact": "Continued access to seed treatments for 2027 crop year.",
+      "marketImpact": "Neutral; avoids supply disruption for treated seed.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "033",
+    "category": "crops",
+    "headline": "Root rot affecting pea stands in Saskatchewan",
+    "source": "Sask Pulse Growers",
+    "publishedAt": "2026-06-19T17:04:43.812Z",
+    "confidence": 88,
+    "rawContent": "Root rot affecting pea stands in Saskatchewan. Aphanomyces root rot causing 20-40% stand reduction in affected pea fields. Wet spring conditions favored pathogen development.",
+    "aiSummary": {
+      "summary": "Aphanomyces root rot causing 20-40% stand reduction in affected pea fields. Wet spring conditions favored pathogen development.",
+      "farmerImpact": "Consider fungicide seed treatment for next year; extend rotation.",
+      "marketImpact": "Lower pea production could support prices modestly.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "034",
+    "category": "markets",
+    "headline": "Flax prices steady despite weak export demand",
+    "source": "Saskatchewan Flax",
+    "publishedAt": "2026-06-19T13:04:43.812Z",
+    "confidence": 80,
+    "rawContent": "Flax prices steady despite weak export demand. Flax holding at $14.50/bu with limited buyer interest. European demand soft due to competing Black Sea supplies.",
+    "aiSummary": {
+      "summary": "Flax holding at $14.50/bu with limited buyer interest. European demand soft due to competing Black Sea supplies.",
+      "farmerImpact": "Hold flax if storage available; wait for fall export demand.",
+      "marketImpact": "Neutral to slightly bearish near-term.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "035",
+    "category": "technology",
+    "headline": "Variable rate seeding maps integrated with FMIS",
+    "source": "Climate FieldView",
+    "publishedAt": "2026-06-19T09:04:43.812Z",
+    "confidence": 75,
+    "rawContent": "Variable rate seeding maps integrated with FMIS. Major farm management platforms now support seamless variable rate seeding prescription upload to most planter monitors.",
+    "aiSummary": {
+      "summary": "Major farm management platforms now support seamless variable rate seeding prescription upload to most planter monitors.",
+      "farmerImpact": "Easier adoption of precision seeding without custom programming.",
+      "marketImpact": "Precision ag adoption barrier lowered.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "036",
+    "category": "weather",
+    "headline": "Excessive moisture delays haying in eastern Ontario",
+    "source": "OMAFRA Weather",
+    "publishedAt": "2026-06-19T05:04:43.812Z",
+    "confidence": 89,
+    "rawContent": "Excessive moisture delays haying in eastern Ontario. Rainfall 150% of normal in June has prevented first-cut haying across eastern Ontario. Forage quality declining rapidly.",
+    "aiSummary": {
+      "summary": "Rainfall 150% of normal in June has prevented first-cut haying across eastern Ontario. Forage quality declining rapidly.",
+      "farmerImpact": "Prioritize haying at first weather window; consider haylage if too wet.",
+      "marketImpact": "Forage shortage may increase feed costs for livestock operations.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "037",
+    "category": "exports",
+    "headline": "South Korea tenders for 65,000 tonnes Canadian wheat",
+    "source": "GTA",
+    "publishedAt": "2026-06-19T01:04:43.812Z",
+    "confidence": 84,
+    "rawContent": "South Korea tenders for 65,000 tonnes Canadian wheat. KFA South Korea issued tender for 65,000 tonnes of Canadian wheat for August shipment. Competition from Australian origin expected.",
+    "aiSummary": {
+      "summary": "KFA South Korea issued tender for 65,000 tonnes of Canadian wheat for August shipment. Competition from Australian origin expected.",
+      "farmerImpact": "Export demand remains solid for quality wheat.",
+      "marketImpact": "Supportive for CWRS basis levels.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "038",
+    "category": "policy",
+    "headline": "Interprovincial trade barriers on ag products reduced",
+    "source": "Canadian Federation of Agriculture",
+    "publishedAt": "2026-06-18T21:04:43.812Z",
+    "confidence": 87,
+    "rawContent": "Interprovincial trade barriers on ag products reduced. New agreement harmonizes trucking regulations for agricultural products crossing provincial borders. Reduced inspection delays at checkpoints.",
+    "aiSummary": {
+      "summary": "New agreement harmonizes trucking regulations for agricultural products crossing provincial borders. Reduced inspection delays at checkpoints.",
+      "farmerImpact": "Lower transport costs and faster delivery to domestic markets.",
+      "marketImpact": "Improved domestic market access for all commodities.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "039",
+    "category": "crops",
+    "headline": "Bertha armyworm trap counts rising in Manitoba",
+    "source": "Manitoba Agriculture",
+    "publishedAt": "2026-06-18T17:04:43.812Z",
+    "confidence": 86,
+    "rawContent": "Bertha armyworm trap counts rising in Manitoba. Bertha armyworm trap counts exceeded 900 moths in Carman and Portage areas. Larval scouting recommended in 7-10 days.",
+    "aiSummary": {
+      "summary": "Bertha armyworm trap counts exceeded 900 moths in Carman and Portage areas. Larval scouting recommended in 7-10 days.",
+      "farmerImpact": "Scout canola fields at podding stage; treat if 20+ larvae per square metre.",
+      "marketImpact": "Localized yield risk if populations develop.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "040",
+    "category": "markets",
+    "headline": "Durum wheat premiums widen on quality concerns",
+    "source": "Sask Wheat",
+    "publishedAt": "2026-06-18T13:04:43.812Z",
+    "confidence": 85,
+    "rawContent": "Durum wheat premiums widen on quality concerns. CWAD premiums over CPS wheat widened to $1.80/bu on protein concerns in southern growing regions. Milling quality at risk from heat stress.",
+    "aiSummary": {
+      "summary": "CWAD premiums over CPS wheat widened to $1.80/bu on protein concerns in southern growing regions. Milling quality at risk from heat stress.",
+      "farmerImpact": "Manage protein with timely nitrogen if rain allows application.",
+      "marketImpact": "Bullish for high-quality durum if heat stress materializes.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "041",
+    "category": "technology",
+    "headline": "Robotic weed control startup raises $45M Series B",
+    "source": "AgFunder",
+    "publishedAt": "2026-06-18T09:04:43.812Z",
+    "confidence": 72,
+    "rawContent": "Robotic weed control startup raises $45M Series B. Carbon Robotics secured $45M to scale laser weeding robots for row crops. Commercial units shipping to US farms in 2027.",
+    "aiSummary": {
+      "summary": "Carbon Robotics secured $45M to scale laser weeding robots for row crops. Commercial units shipping to US farms in 2027.",
+      "farmerImpact": "Future reduction in herbicide dependency for vegetable and row crops.",
+      "marketImpact": "Ag robotics investment accelerating globally.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "042",
+    "category": "weather",
+    "headline": "Tornado risk elevated for southern Manitoba",
+    "source": "Environment Canada",
+    "publishedAt": "2026-06-18T05:04:43.812Z",
+    "confidence": 92,
+    "rawContent": "Tornado risk elevated for southern Manitoba. Severe thunderstorm watch issued with tornado risk for Red River Valley. Large hail and damaging winds possible this afternoon.",
+    "aiSummary": {
+      "summary": "Severe thunderstorm watch issued with tornado risk for Red River Valley. Large hail and damaging winds possible this afternoon.",
+      "farmerImpact": "Secure equipment and livestock; avoid field work during storm window.",
+      "marketImpact": "Localized crop damage possible; insurance claims likely.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "043",
+    "category": "exports",
+    "headline": "China resumes canola imports from Canada",
+    "source": "Global Affairs Canada",
+    "publishedAt": "2026-06-18T01:04:43.812Z",
+    "confidence": 91,
+    "rawContent": "China resumes canola imports from Canada. China lifted restrictions on two major Canadian canola exporters after 18-month suspension. Initial shipments of 200,000 tonnes expected.",
+    "aiSummary": {
+      "summary": "China lifted restrictions on two major Canadian canola exporters after 18-month suspension. Initial shipments of 200,000 tonnes expected.",
+      "farmerImpact": "Major export market reopening; positive for canola basis.",
+      "marketImpact": "Very bullish for canola complex.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "044",
+    "category": "policy",
+    "headline": "Farm debt mediation program expanded nationally",
+    "source": "Agriculture Canada",
+    "publishedAt": "2026-06-17T21:04:43.812Z",
+    "confidence": 88,
+    "rawContent": "Farm debt mediation program expanded nationally. Federal program offering free financial mediation for distressed farm operations expanded to all provinces. No income threshold required.",
+    "aiSummary": {
+      "summary": "Federal program offering free financial mediation for distressed farm operations expanded to all provinces. No income threshold required.",
+      "farmerImpact": "Support available for operations facing cash flow challenges.",
+      "marketImpact": "May reduce forced sales pressure on land market.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "045",
+    "category": "crops",
+    "headline": "Cereal leaf beetle spreading in Atlantic Canada",
+    "source": "AAFC Entomology",
+    "publishedAt": "2026-06-17T17:04:43.812Z",
+    "confidence": 87,
+    "rawContent": "Cereal leaf beetle spreading in Atlantic Canada. Cereal leaf beetle now confirmed in all four Atlantic provinces. Oat and wheat crops most affected; yield losses up to 25% reported.",
+    "aiSummary": {
+      "summary": "Cereal leaf beetle now confirmed in all four Atlantic provinces. Oat and wheat crops most affected; yield losses up to 25% reported.",
+      "farmerImpact": "Scout cereal crops weekly; pyrethroid insecticides effective if threshold exceeded.",
+      "marketImpact": "Regional oat production at risk.",
+      "riskLevel": "Medium"
+    }
+  },
+  {
+    "id": "046",
+    "category": "markets",
+    "headline": "Live cattle futures rally supports feed grain demand",
+    "source": "CME Group",
+    "publishedAt": "2026-06-17T13:04:43.812Z",
+    "confidence": 83,
+    "rawContent": "Live cattle futures rally supports feed grain demand. Live cattle hit record highs, supporting feed barley and corn demand from feedlots. Feed grain basis firming in Alberta.",
+    "aiSummary": {
+      "summary": "Live cattle hit record highs, supporting feed barley and corn demand from feedlots. Feed grain basis firming in Alberta.",
+      "farmerImpact": "Strong demand for feed barley; consider forward contracts.",
+      "marketImpact": "Bullish for feed grains in cattle feeding regions.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "047",
+    "category": "technology",
+    "headline": "Soil sensor network provides real-time moisture data",
+    "source": "CropX",
+    "publishedAt": "2026-06-17T09:04:43.812Z",
+    "confidence": 77,
+    "rawContent": "Soil sensor network provides real-time moisture data. Wireless soil moisture sensor networks now cover 2 million acres in Western Canada. Data integrates with irrigation scheduling apps.",
+    "aiSummary": {
+      "summary": "Wireless soil moisture sensor networks now cover 2 million acres in Western Canada. Data integrates with irrigation scheduling apps.",
+      "farmerImpact": "Optimize irrigation timing; water savings of 20-30% reported.",
+      "marketImpact": "Water-efficient farming becoming competitive advantage.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "048",
+    "category": "weather",
+    "headline": "Dry conditions concern Peace River cereal growers",
+    "source": "BC Agriculture",
+    "publishedAt": "2026-06-17T05:04:43.812Z",
+    "confidence": 88,
+    "rawContent": "Dry conditions concern Peace River cereal growers. Peace River received only 40% of normal June rainfall. Spring cereals showing moisture stress at heading stage.",
+    "aiSummary": {
+      "summary": "Peace River received only 40% of normal June rainfall. Spring cereals showing moisture stress at heading stage.",
+      "farmerImpact": "Assess crop insurance options; yield potential declining without rain.",
+      "marketImpact": "Regional production shortfall could support grain prices.",
+      "riskLevel": "High"
+    }
+  },
+  {
+    "id": "049",
+    "category": "exports",
+    "headline": "Morocco increases durum wheat imports",
+    "source": "IGC",
+    "publishedAt": "2026-06-17T01:04:43.812Z",
+    "confidence": 85,
+    "rawContent": "Morocco increases durum wheat imports. Morocco tender seeks 300,000 tonnes of durum wheat for September delivery. Canadian CWAD competitive against EU origin.",
+    "aiSummary": {
+      "summary": "Morocco tender seeks 300,000 tonnes of durum wheat for September delivery. Canadian CWAD competitive against EU origin.",
+      "farmerImpact": "Strong export demand for quality durum wheat.",
+      "marketImpact": "Bullish for durum premiums.",
+      "riskLevel": "Low"
+    }
+  },
+  {
+    "id": "050",
+    "category": "policy",
+    "headline": "AgriStability compensation rates increased",
+    "source": "Agriculture Canada",
+    "publishedAt": "2026-06-16T21:04:43.812Z",
+    "confidence": 93,
+    "rawContent": "AgriStability compensation rates increased. Federal-provincial AgriStability program compensation rate increased from 70% to 80% of margin shortfall for 2026 program year.",
+    "aiSummary": {
+      "summary": "Federal-provincial AgriStability program compensation rate increased from 70% to 80% of margin shortfall for 2026 program year.",
+      "farmerImpact": "Enhanced risk management protection for margin declines.",
+      "marketImpact": "Reduces downside risk for farm financial planning.",
+      "riskLevel": "Low"
+    }
+  }
+]
